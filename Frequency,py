@@ -1,0 +1,6 @@
+data = {"Codingal": 3, "is": 2, "best": 2, "for": 2, "Coding": 1}
+target_number = int(input("Enter the number you want tp check the frequency of: "))
+
+# Count occurrences
+frequency = list(data.values()).count(target_number)
+print(frequency)  # Output: 2
